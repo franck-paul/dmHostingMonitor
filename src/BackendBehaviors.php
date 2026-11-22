@@ -322,7 +322,7 @@ class BackendBehaviors
                         ->items([
                             (new Strong($hdPercent . '%'))
                                 ->class(['barre', self::getLevelClass(100 - $hdPercent, $first_threshold, $second_threshold)])
-                                ->extra('style="width: ' . min($hdPercent, 100) . '%;"'),
+                                ->style('width: ' . min($hdPercent, 100) . '%;'),
                         ]);
                     if ($large) {
                         $blocks[] = (new Para())
@@ -365,7 +365,7 @@ class BackendBehaviors
                         ->items([
                             (new Strong($hdMaxPercent . '%'))
                                 ->class(['barre', self::getLevelClass($hdMaxPercent, $first_threshold, $second_threshold)])
-                                ->extra('style="width: ' . min($hdMaxPercent, 100) . '%;"'),
+                                ->style('width: ' . min($hdMaxPercent, 100) . '%;'),
                         ]);
                     if ($large) {
                         $blocks[] = (new Para())
@@ -411,7 +411,7 @@ class BackendBehaviors
                     ->items([
                         (new Strong($dbMaxPercent . '%'))
                             ->class(['barre', self::getLevelClass($dbMaxPercent, $first_threshold, $second_threshold)])
-                            ->extra('style="width: ' . min($dbMaxPercent, 100) . '%;"'),
+                            ->style('width: ' . min($dbMaxPercent, 100) . '%;'),
                     ]);
                 if ($large) {
                     $blocks[] = (new Para())
