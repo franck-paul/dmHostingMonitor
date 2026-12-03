@@ -5,15 +5,8 @@
 [![Issues](https://img.shields.io/github/issues/franck-paul/dmHostingMonitor)](https://github.com/franck-paul/dmHostingMonitor/issues)
 [![License](https://img.shields.io/github/license/franck-paul/dmHostingMonitor)](https://github.com/franck-paul/dmHostingMonitor/blob/main/LICENSE)
 
-Dotclear 2 plugin
+## Présentation
 
-Note: You must install and if necessary enable **dmHelper** plugin to use this plugin
+Ajoute au tableau de bord des informations sur l’hébergement et le serveur. Le plugin dmHelper doit aussi être installé et activé si nécessaire.
 
-## Minified versions of CSS and Js are done with a pre-commit hook
-
-```bash
-# Minify CSS and Js
-minify css/style.css > css/style.min.css
-minify js/admin.js > js/admin.min.js
-minify js/service.js > js/service.min.js
-```
+Remarque : le plugin **dmHelper** doit également être installé et, si nécessaire, activé.
