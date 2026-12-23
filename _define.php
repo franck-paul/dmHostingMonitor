@@ -11,6 +11,7 @@
  * @copyright Franck Paul contact@open-time.net
  * @copyright GPL-2.0 https://www.gnu.org/licenses/gpl-2.0.html
  */
+
 declare(strict_types=1);
 
 if (isset($this) && is_object($this) && method_exists($this, 'registerModule') && isset($this->id) && is_string($this->id)) {
@@ -18,11 +19,11 @@ if (isset($this) && is_object($this) && method_exists($this, 'registerModule') &
         'Hosting Monitor Dashboard Module',
         'Display server information on dashboard',
         'Franck Paul',
-        '7.1',
+        '8.0',
         [
-            'date'     => '2026-11-07T16:45:02+0100',
+            'date'     => '2026-12-23T08:31:21+0100',
             'requires' => [
-                ['core', '2.39'],
+                ['core', '2.41'],
                 ['dmHelper'],
             ],
             'permissions' => 'My',
