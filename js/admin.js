@@ -4,7 +4,7 @@
 dotclear.ready(() => {
   const values = dotclear.getData('dm_hostingmonitor_values');
 
-  const draw = (id, value) =>
+  const draw = (id, value, displayRemaining = false) =>
     new JustGage({
       id,
       value,
@@ -12,10 +12,12 @@ dotclear.ready(() => {
       max: 100,
       label: '%',
       showInnerShadow: false,
+      valueFontColor: 'currentColor',
+      displayRemaining
     });
 
   if (values.hd_free !== undefined) {
-    draw('hd-free', values.hd_free);
+    draw('hd-free', values.hd_free, true);
   }
 
   if (values.hd_used !== undefined) {
